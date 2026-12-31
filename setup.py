@@ -19,5 +19,6 @@ if __name__ == "__main__":
     url = 'https://github.com/dilwong/nanonis_load',
     install_requires = requirements,
     packages=['nanonis_load'],
+    package_data={'nanonis_load': ['cmaps/*.csv']},
     package_dir={'nanonis_load': 'nanonis_load'}
     )
